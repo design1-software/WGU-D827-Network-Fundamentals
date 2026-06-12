@@ -15,8 +15,8 @@ Interactive flashcards for WGU **D827 Fundamentals of Information Security**, bu
 Each card carries three layers of content:
 
 1. **Answer** — the textbook definition
-2. **Why this matters** — the reasoning behind it, so reworded exam questions don't trip you up
-3. **Memory hook** — a vivid mnemonic (acronym, image, story, or analogy) that anchors the abstract concept to something concrete. Hooks are the fastest way to make material *sticky*.
+1. **Why this matters** — the reasoning behind it, so reworded exam questions don't trip you up
+1. **Memory hook** — a vivid mnemonic (acronym, image, story, or analogy) that anchors the abstract concept to something concrete. Hooks are the fastest way to make material *sticky*.
 
 ## How to use this deck effectively
 
@@ -56,9 +56,9 @@ The hook isn't a replacement for the definition — it's a *retrieval handle* th
 How to study with them:
 
 1. **Read the hook out loud, then close your eyes and picture it** for 3-5 seconds. The vividness is what makes it stick — skimming silently is half as effective.
-2. **When recalling later, retrieve the hook first.** "What is asymmetric encryption?" → mental image of the mailbox → definition follows. The hook is the doorway to the answer, not the answer itself.
-3. **Make your own hook if mine doesn't click for you.** A hook only works if it's vivid *to you* — a personal connection (something from your job, family, or a movie you love) always beats a generic one. Hooks are also a learnable skill; making your own builds the muscle.
-4. **On the exam, when stuck on a question, retrieve the hook before the answer.** If you remember "DAC = Google Drive, D for Discretion of the data owner," the definition flows from there.
+1. **When recalling later, retrieve the hook first.** "What is asymmetric encryption?" → mental image of the mailbox → definition follows. The hook is the doorway to the answer, not the answer itself.
+1. **Make your own hook if mine doesn't click for you.** A hook only works if it's vivid *to you* — a personal connection (something from your job, family, or a movie you love) always beats a generic one. Hooks are also a learnable skill; making your own builds the muscle.
+1. **On the exam, when stuck on a question, retrieve the hook before the answer.** If you remember "DAC = Google Drive, D for Discretion of the data owner," the definition flows from there.
 
 ### Study by concept ladders, not card numbers
 
@@ -103,9 +103,9 @@ npm run preview
 This repo includes a `netlify.toml` that configures the build automatically:
 
 1. Push the repo to GitHub
-2. In Netlify: **Add new site → Import an existing project → GitHub → select this repo**
-3. Netlify reads `netlify.toml` and uses `npm run build` + `dist` as the publish folder
-4. Click **Deploy site**
+1. In Netlify: **Add new site → Import an existing project → GitHub → select this repo**
+1. Netlify reads `netlify.toml` and uses `npm run build` + `dist` as the publish folder
+1. Click **Deploy site**
 
 The `netlify.toml` also adds an SPA redirect rule so deep links don't 404.
 
