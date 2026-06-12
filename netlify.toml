@@ -1,0 +1,27 @@
+# =============================================================================
+# Netlify configuration
+# -----------------------------------------------------------------------------
+# This file tells Netlify how to build and serve the site. When you connect
+# this repo to Netlify, it reads this file and uses these settings - you
+# won't need to configure anything in the Netlify UI.
+# =============================================================================
+
+[build]
+  # The command Netlify runs to build the production site
+  command = "npm run build"
+
+  # The folder Vite outputs the built site to - Netlify serves files from here
+  publish = "dist"
+
+# -----------------------------------------------------------------------------
+# SPA redirect rule
+# -----------------------------------------------------------------------------
+# This is a single-page app, so any URL the user lands on should serve
+# index.html and let React handle routing. Without this, deep links would
+# 404 because there's no actual /some-route file on disk.
+# -----------------------------------------------------------------------------
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

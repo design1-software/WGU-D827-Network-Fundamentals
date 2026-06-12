@@ -1,0 +1,11 @@
+/* ============================================================================
+   Global stylesheet
+   ----------------------------------------------------------------------------
+   These three Tailwind directives are required - they pull in all the utility
+   classes we use in our components. Tailwind replaces them at build time with
+   actual CSS rules.
+   ============================================================================ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

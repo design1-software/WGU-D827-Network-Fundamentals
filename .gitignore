@@ -1,0 +1,36 @@
+# ============================================================================
+# .gitignore
+# ----------------------------------------------------------------------------
+# Files and folders that should NOT be committed to git. These are either
+# generated (build outputs, dependencies) or local to a developer's machine
+# (editor settings, OS files).
+# ============================================================================
+
+# Dependencies - npm install will recreate this
+node_modules
+
+# Build output - Netlify will rebuild this from source
+dist
+dist-ssr
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
